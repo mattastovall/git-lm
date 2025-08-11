@@ -1,0 +1,14 @@
+{
+  "name": "git-lm",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "git-lm": "bin/git-lm.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "execa": "^9.5.0"
+  }
+}
